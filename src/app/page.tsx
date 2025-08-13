@@ -47,6 +47,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
         <div className="mx-auto max-w-6xl px-6 py-16 grid gap-10 md:grid-cols-[1.2fr_0.8fr] items-center">
           <div>
             <h1 className="text-4xl font-bold">Weidmüller Whitepapers</h1>
+            <p style={{color: 'red'}}>This is a brand-new Git test change!</p>
             <div className="mt-3 h-1 w-20" style={{ backgroundColor: "#EF7800" }} />
             <p className="mt-4 text-gray-700 max-w-2xl">
               Practical, engineering-led guidance on connectivity, edge, and safety—built from real deployments.
@@ -149,6 +150,10 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
           </form>
           <p className="mt-2 text-xs text-gray-500">By subscribing you agree to our privacy policy.</p>
         </div>
+        <p>This is my first Git test change!</p>
+        <p>git add test</p>
+        <p>Trying commit without add</p>
+        <p>test</p>
       </section>
     </main>
   );
