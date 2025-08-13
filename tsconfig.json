@@ -19,7 +19,7 @@
       }
     ],
     "paths": {
-      "? What import alias would you like configured? › @/*": ["./src/*"]
+      "@/*": ["./src/*"]
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
