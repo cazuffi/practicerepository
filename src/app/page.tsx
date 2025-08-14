@@ -46,7 +46,15 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
       <section className="bg-gray-50 border-b">
         <div className="mx-auto max-w-6xl px-6 py-16 grid gap-10 md:grid-cols-[1.2fr_0.8fr] items-center">
           <div>
-            <h1 className="text-4xl font-bold">Weidmüller Whitepapers</h1>
+            <h1
+              className="text-4xl font-bold animate-flash"
+              style={{
+                animation: "flash-in 1.2s cubic-bezier(.4,0,.2,1)"
+              }}
+            >
+              Weidmüller Whitepapers
+            </h1>
+/* Add flashing animation to global styles */
             <div className="mt-3 h-1 w-20" style={{ backgroundColor: "#EF7800" }} />
             <p className="mt-4 text-gray-700 max-w-2xl">
               Practical, engineering-led guidance on connectivity, edge, and safety—built from real deployments.
