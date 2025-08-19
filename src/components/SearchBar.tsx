@@ -75,7 +75,7 @@ export default function SearchBar({ initialQuery, suggestions }: Props) {
           {filtered.map((s, idx) => (
             <li
               key={s.slug}
-              className={`cursor-pointer px-3 py-2 text-sm ${idx === highlightedIndex ? "bg-gray-100" : ""}`}
+              className={`cursor-pointer px-3 py-2 text-sm text-black ${idx === highlightedIndex ? "bg-gray-100" : ""}`}
               onMouseEnter={() => setHighlightedIndex(idx)}
               onMouseDown={(e) => {
                 e.preventDefault();
